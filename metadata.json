@@ -1,0 +1,5 @@
+{
+  "name": "AI TestGen",
+  "description": "An AI-powered test generation and coverage analysis platform for developers.",
+  "requestFramePermissions": []
+}
